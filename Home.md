@@ -5,6 +5,13 @@
 * https://formulae.brew.sh/cask/eloston-chromium#default
 * https://ungoogled-software.github.io/ungoogled-chromium-binaries/
 
+```
+➜  119.0.6045.199-1.1,1701702395 git:(stable) brew ls $'eloston-chromium'
+==> App
+/Applications/Chromium.app (159 files, 285.7MB)
+➜  119.0.6045.199-1.1,1701702395 git:(stable)  /Applications/Chromium.app 
+```
+
 ## Ungoogled Chromium with Selenium
 * https://stackoverflow.com/questions/54567901/how-to-run-a-chromium-browser-with-selenium
 * https://duckduckgo.com/?t=ffab&q=selenium+ungoogled+chromium&ia=web
