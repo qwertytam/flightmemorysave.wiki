@@ -43,3 +43,10 @@
 ## Website login
 * https://www.zenrows.com/blog/web-scraping-login-python#how
 * https://github.com/TobiasUr/FlightMemoryExporter/blob/main/Main.py
+
+## Airport Data
+* https://github.com/mborsetti/airportsdata
+* https://openflights.org/data.php
+* https://ourairports.com/help/data-dictionary.html
+* https://github.com/davidmegginson/ourairports-data
+* https://ourairports.com/data/
